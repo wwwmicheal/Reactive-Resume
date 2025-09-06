@@ -21,6 +21,7 @@ export default defineConfig({
     host: true,
     port: 5173,
     fs: { allow: [searchForWorkspaceRoot(process.cwd())] },
+    allowedHosts: ["work-1-letlmbkiuzgtxdnr.prod-runtime.all-hands.dev", "work-2-letlmbkiuzgtxdnr.prod-runtime.all-hands.dev"],
   },
 
   optimizeDeps: {

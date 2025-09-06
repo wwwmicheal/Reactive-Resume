@@ -20,6 +20,7 @@ import { Fragment, useRef } from "react";
 import { Link } from "react-router";
 
 import { Icon } from "@/client/components/icon";
+import { ResumeParser } from "@/client/components/resume-parser";
 import { UserAvatar } from "@/client/components/user-avatar";
 import { UserOptions } from "@/client/components/user-options";
 import { useResumeStore } from "@/client/stores/resume";
@@ -162,6 +163,8 @@ export const LeftSidebar = () => {
 
       <ScrollArea orientation="vertical" className="h-screen flex-1 pb-16 lg:pb-0">
         <div ref={containterRef} className="grid gap-y-10 p-6 @container/left">
+          <ResumeParser />
+          <Separator />
           <BasicsSection />
           <Separator />
           <SummarySection />
